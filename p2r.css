@@ -1,0 +1,51 @@
+h1 {
+    font-size: large;
+    font-style: oblique;
+}
+div{
+    height: 300px;
+    width: 300px;
+    background-color: chartreuse;
+}
+
+@media (max-width:300px){
+    div{
+        background-color: green;
+    }
+}
+
+@media (min-width:300px) and (max-width:400px){
+    div{
+        background-color: pink;
+    }
+}
+
+@media (min-width:400px) and (max-width:600px){
+    div{
+        background-color: red;
+    }
+}
+
+@media (min-width:600px){
+    div{
+        background-color: blue;
+    }
+}
+
+.loader {
+         height: 200px;
+         width: 200px; 
+         border: 10px solid grey;
+         border-top: 10px solid black;
+         border-radius: 50%;
+         animation: spinAnimate 2s ease-in 1.5s infinite normal;
+}
+
+@keyframes spinAnimate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
